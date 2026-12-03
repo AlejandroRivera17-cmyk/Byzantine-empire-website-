@@ -1,0 +1,85 @@
+<!--
+    Author: Alejandro Rivera
+    Date: 12/6/2026
+    Contact page
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Byzantine Empire | Contact</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>The Byzantine Empire </h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../history&rulers/index.html">History & Rulers</a></li>
+            <li><a href="../culture&religion/index.html">Culture & Religion</a></li>
+            <li><a href="../gallery&art/index.html">Gallery & Art</a></li>
+            <li><a href="index.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <div class="content-grid">
+            <section class="card">
+                <h2>Share some Feedback!</h2>
+                    <p>Please fill out the form below.</p>
+
+                   <form action="index.html" method="get" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="era">Favorite Byzantine Era:</label>
+                            <select id="era" name="era">
+                                <option value="Select">Select</option>
+                                <option value="early">Early Byzantine & Age of Justinian(330-565)</option>
+                                <option value="iconoclasm">Heraclian & Iconoclast Period(610-843)</option>
+                                <option value="macedonian">Macedonian Renaissance (867-1056)</option>
+                                <option value="komnenian">Komnenian Restoration (1081-1185)</option>
+                                <option value="palaiologan">Palaiologan Era & Fall of Constantinople (1261-1453)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comments">Comments:</label>
+                            <textarea id="comments" name="comments" rows="5" placeholder="Write your comments or suggestions here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+            </section>
+            
+            <aside class="card direct-contact">
+                <h3>Direct Email Contact</h3>
+                <p>Feel free to reach out anytime using the link below:</p>
+                <p>
+                    <a href="mailto:arive520@fiu.edu" class="mailto-link">arive520@fiu.edu</a>
+                </p>
+            </aside>
+
+        </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; Alejandro Rivera</p>
+        <p><a href="../index.html">Back to Home Page</a></p>
+    </footer>
+    
+</body>
